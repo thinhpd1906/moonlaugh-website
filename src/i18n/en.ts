@@ -21,6 +21,7 @@ export const en = {
     contactTitle: 'Contact · Moonlaugh',
     contactDescription: 'Tell us about your project. Free first consultation in English or Vietnamese.',
     notFoundTitle: 'Page not found · Moonlaugh',
+    ogImageAlt: 'Moonlaugh · Software studio in Hanoi: apps, websites, AI and data',
   },
   common: {
     skip: 'Skip to content',

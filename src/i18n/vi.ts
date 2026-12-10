@@ -20,6 +20,7 @@ export const vi: Dict = {
     contactTitle: 'Liên hệ · Moonlaugh',
     contactDescription: 'Kể cho chúng tôi về dự án của bạn. Tư vấn miễn phí lần đầu bằng tiếng Việt hoặc tiếng Anh.',
     notFoundTitle: 'Không tìm thấy trang · Moonlaugh',
+    ogImageAlt: 'Moonlaugh · Studio phần mềm tại Hà Nội: ứng dụng, website, AI và dữ liệu',
   },
   common: {
     skip: 'Chuyển đến nội dung',

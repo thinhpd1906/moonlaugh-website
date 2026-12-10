@@ -14,3 +14,4 @@ One document per feature. Start a new one from [_TEMPLATE.md](_TEMPLATE.md).
 | Contact form | Live (1.0.0), needs real key | [contact-form.md](contact-form.md) |
 | Contact channels and community | Live (1.0.0) | [contact-channels.md](contact-channels.md) |
 | Floating chat button | Live (1.0.0) | [chat-widget.md](chat-widget.md) |
+| SEO and social sharing | Live (Unreleased) | [seo-and-sharing.md](seo-and-sharing.md) |

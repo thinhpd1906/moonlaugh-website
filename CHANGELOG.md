@@ -9,12 +9,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## [Unreleased]
 
+### Added
+- Bilingual `/sitemap.xml` endpoint listing all top-level pages and published team profiles with `en` / `vi` `hreflang` alternates, plus `Sitemap:` in `public/robots.txt`.
+- Social share metadata (`og:image`, `og:image:width`, `og:image:height`, localised `og:image:alt`, and `twitter:card`) using `/og-image.png` with an optional `image` prop on `BaseLayout`.
+
 ### Planned
 - Connect the real Web3Forms access key in the hosting settings.
 - Change the community group URL slug (currently "xuatkhaulaodong…") to a studio-appropriate one.
 - Add a real photo for Bryan and publish other team members once they agree.
 - Buy the domain and update `site` in `astro.config.mjs` and `SITE.url` in `src/config/site.ts`.
-- Sitemap and social share image.
 - Automated accessibility checks (axe) in the e2e suite.
 
 ## [1.0.0] - 2026-11-20
